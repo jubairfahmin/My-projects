@@ -1,0 +1,39 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing : border-box ;
+}
+
+body{
+    min-height :100vh;
+    width:100vw;
+    display :flex;
+    justify-content :center;
+    align-items : center ;
+    background-color :#000000c5;
+}
+
+.svgs{
+    height:100px;
+    position :absolute;
+    opacity:0;
+    transition: opacity 400ms ease;
+    color:white;
+}
+
+.loader-div{
+    height:300px;
+    width:300px;
+    background-color :#ffeaff;
+      display : flex ;
+    justify-content :center;
+    align-items :center;
+    border-radius: 10px;
+    
+}
+
+.loading-char{
+  margin-top :180px;
+    font-size :20px;
+    margin-left :15px;
+}
